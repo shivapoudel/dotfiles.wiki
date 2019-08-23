@@ -1,4 +1,4 @@
-This post will guide you through clean (non-polluting) Windows 10 installations of PHP 7, Composer and PHP CodeSniffer and will show you how to integrate it all with Visual Studio Code as a bonus.
+This post will guide you through clean (non-polluting) Windows 10 installations of PHP 7, Composer and PHP CodeSniffer.
 
 - Download one of the suitable [PHP x64 NTS binaries](https://windows.php.net/download/) and extract the zip content to `C:\Program Files\php-x64`
 - Run the Composer [Windows installer](https://getcomposer.org/download/) and make sure it detects your PHP installation before completing the installation.
@@ -7,5 +7,6 @@ This post will guide you through clean (non-polluting) Windows 10 installations 
 ```
 composer config --global repos.packagist composer https://packagist.org
 composer global require wpeverest/wpeverest-sniffs
+composer global require woocommerce/woocommerce-sniffs
 phpcs --version
 ```
